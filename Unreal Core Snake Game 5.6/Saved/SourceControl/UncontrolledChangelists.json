@@ -1,0 +1,46 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Map/Snake.umap",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/BP_SnakeHead.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/SnakeGameMode.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Music/game-music-loop-6-144641.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Music/Background_music.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/MoveUp.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/IMC_Snake.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/MoveDown.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/MoveLeft.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/MoveRight.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/WBP_GameOver.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/Fruit.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Materials/Background.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/DeadZone.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Materials/Fruit.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Materials/Head.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Materials/Walls.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/NewInputAction.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/Input/NewInputMappingContext.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/BP_Snake.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Blueprints/BP_SnakeController.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Character/NewBlueprint.uasset",
+				"C:/Users/zexiy/OneDrive/Desktop/Unreal Core Snake Game 5.6/Content/SnakeGame/Music/game-music-loop-6-144641_Cue.uasset",
+				"C:/Users/mbektic/Documents/Unreal Projects/Unreal Core Snake Game 5.6/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/mbektic/Desktop/mbektic/Documents/Unreal Projects/Unreal Core Snake Game 5.6/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Map/Snake.umap",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Blueprints/BP_SnakeHead.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Blueprints/Fruit.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Blueprints/SnakeTail.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Materials/Red.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Materials/Green.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Materials/Blue.uasset",
+				"D:/Unreal Projects/Snake/Content/SnakeGame/Blueprints/WBP_GameOver.uasset"
+			]
+		}
+	]
+}
